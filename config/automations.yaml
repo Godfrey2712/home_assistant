@@ -1,1 +1,18 @@
-[]
+- id: '1755719609497'
+  alias: Battery Notification
+  description: ''
+  triggers:
+  - type: battery_level
+    device_id: 948f51dacb80f2d9349328661183b5b2
+    entity_id: 066b86e2a6a19bee89c9a5f3b036c612
+    domain: sensor
+    trigger: device
+    below: 30
+  conditions: []
+  actions:
+  - action: notify.notify
+    metadata: {}
+    data:
+      message: Your Battery is low, please charge
+      title: From Home Assistant
+  mode: single

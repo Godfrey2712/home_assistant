@@ -14,6 +14,17 @@
         "name": "Home Assistant Content",
         "system_generated": true,
         "local_only": false
+      },
+      {
+        "id": "7aed93c9c0084e3e9179232fbc72ad80",
+        "group_ids": [
+          "system-admin"
+        ],
+        "is_owner": true,
+        "is_active": true,
+        "name": "GODFREY INYAMA",
+        "system_generated": false,
+        "local_only": false
       }
     ],
     "groups": [
@@ -30,7 +41,17 @@
         "name": "Read Only"
       }
     ],
-    "credentials": [],
+    "credentials": [
+      {
+        "id": "5a382f2197994faf9347e852626e25e4",
+        "user_id": "7aed93c9c0084e3e9179232fbc72ad80",
+        "auth_provider_type": "homeassistant",
+        "auth_provider_id": null,
+        "data": {
+          "username": "godfrey2712"
+        }
+      }
+    ],
     "refresh_tokens": [
       {
         "id": "484c45bf30314d31a79ad7934b5aeeca",
@@ -47,6 +68,40 @@
         "last_used_ip": null,
         "expire_at": null,
         "credential_id": null,
+        "version": "2025.7.4"
+      },
+      {
+        "id": "857481b76fce4b55ae3ae9c9607b6789",
+        "user_id": "7aed93c9c0084e3e9179232fbc72ad80",
+        "client_id": "http://localhost:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2025-08-20T19:22:53.507985+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "a58707475e1d321d0c86620bddf32d8e9ff6862e234c4f2d4d639d6e82bbc982fbc2f4a33e39ca27abe9a71108b9099183975472ce7b306e412381ab7d290b75",
+        "jwt_key": "8560d513bed6a86fe74ea084bdf2ee99f571fb4770f9086f30c4b6f95a20325fb67bb302f45967e81c349cc48d69ea652364b809cf9aa27b1028cdf83ca74903",
+        "last_used_at": "2025-08-22T13:56:34.426934+00:00",
+        "last_used_ip": "::1",
+        "expire_at": 1763646994.426934,
+        "credential_id": "5a382f2197994faf9347e852626e25e4",
+        "version": "2025.7.4"
+      },
+      {
+        "id": "f48d112cac2d4049959a5738f5756cc1",
+        "user_id": "7aed93c9c0084e3e9179232fbc72ad80",
+        "client_id": "https://home-assistant.io/android",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2025-08-20T19:40:49.846484+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "c45097387393075be896fa8972330a1db552939aef4222436c9b46d6684c9c8e965ffda3365bab97288436331226576aa9359e449371e1de8d20b458aa6c9f4f",
+        "jwt_key": "4fba307e0e5496794bfb6c6329b3ddc72f51f6cc81012fd066cd71bcadfa8e34aa54c5e1173fd358033f04f8403078d5b21502f58ff5b5b9b50e346ec37c7bd6",
+        "last_used_at": "2025-08-22T13:26:12.529520+00:00",
+        "last_used_ip": "192.168.1.117",
+        "expire_at": 1763645172.52952,
+        "credential_id": "5a382f2197994faf9347e852626e25e4",
         "version": "2025.7.4"
       }
     ]

@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "minor_version": 1,
+  "key": "person",
+  "data": {
+    "items": [
+      {
+        "id": "godfrey_inyama",
+        "name": "GODFREY INYAMA",
+        "user_id": "7aed93c9c0084e3e9179232fbc72ad80",
+        "device_trackers": [
+          "device_tracker.godfrey_s_samsung"
+        ]
+      }
+    ]
+  }
+}

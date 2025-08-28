@@ -1,0 +1,64 @@
+2025-08-21 00:47:13.999 ERROR (MainThread) [frontend.js.modern.202507023] Uncaught error from Chrome 137.0.0.0 on Linux
+TypeError: Cannot read properties of undefined (reading 'startFocus')
+_setFocusFirstListItem (src/dialogs/quick-bar/ha-quick-bar.ts:537:44)
+call (src/lit-html.ts:2105:28)
+2025-08-21 08:56:36.881 ERROR (MainThread) [habluetooth.scanner] hci0 (34:41:5D:8A:2E:DC): Error stopping scanner: [org.bluez.Error.Failed] No discovery started
+2025-08-22 09:38:56.433 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=47 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=47, family=2, type=2, proto=0, laddr=('0.0.0.0', 42692)>
+2025-08-22 09:38:56.435 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=50 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=50, family=10, type=2, proto=0, laddr=('::', 33900, 0, 0)>
+2025-08-22 10:37:05.826 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=47 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=47, family=2, type=2, proto=0, laddr=('0.0.0.0', 42692)>
+2025-08-22 10:37:05.826 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=50 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=50, family=10, type=2, proto=0, laddr=('::', 33900, 0, 0)>
+2025-08-22 11:52:15.316 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=47 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=47, family=2, type=2, proto=0, laddr=('0.0.0.0', 42692)>
+2025-08-22 11:52:45.318 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=47 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=47, family=2, type=2, proto=0, laddr=('0.0.0.0', 42692)>
+2025-08-22 11:52:51.247 ERROR (MainThread) [homeassistant.components.airthings_ble.config_flow] Unknown error occurred from F4:60:77:76:B2:06: Disconnected from F4:60:77:76:B2:06
+2025-08-22 11:52:51.247 ERROR (MainThread) [homeassistant.components.airthings_ble.config_flow] Unknown error occurred
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/airthings_ble/parser.py", line 696, in _update_device
+    await self._get_device_characteristics(client, device)
+  File "/usr/local/lib/python3.13/site-packages/airthings_ble/parser.py", line 507, in _get_device_characteristics
+    data = await client.read_gatt_char(CHAR_UUID_MODEL_NUMBER_STRING)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/bleak/__init__.py", line 721, in read_gatt_char
+    return await self._backend.read_gatt_char(char_specifier, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/bleak/backends/bluezdbus/client.py", line 738, in read_gatt_char
+    reply = await self._bus.call(
+            ^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/dbus_fast/aio/message_bus.py", line 398, in call
+    await future
+asyncio.exceptions.CancelledError: Interrupted by interrupt context manager
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/homeassistant/components/airthings_ble/config_flow.py", line 102, in async_step_bluetooth
+    device = await self._get_device_data(discovery_info)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/homeassistant/components/airthings_ble/config_flow.py", line 78, in _get_device_data
+    data = await airthings.update_device(ble_device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/airthings_ble/parser.py", line 662, in update_device
+    return await self._update_device(ble_device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/airthings_ble/parser.py", line 691, in _update_device
+    async with interrupt(
+               ~~~~~~~~~^
+        disconnect_future,
+        ^^^^^^^^^^^^^^^^^^
+        DisconnectedError,
+        ^^^^^^^^^^^^^^^^^^
+        f"Disconnected from {client.address}",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ), asyncio_timeout(UPDATE_TIMEOUT):
+    ^
+  File "/usr/local/lib/python3.13/site-packages/async_interrupt/__init__.py", line 89, in __aexit__
+    raise self._exception(self._message) from exc_val
+airthings_ble.parser.DisconnectedError: Disconnected from F4:60:77:76:B2:06
+2025-08-22 11:53:15.320 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=47 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=47, family=2, type=2, proto=0, laddr=('0.0.0.0', 42692)>
+2025-08-22 11:53:45.322 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=47 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=47, family=2, type=2, proto=0, laddr=('0.0.0.0', 42692)>
+2025-08-22 11:54:15.323 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=47 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=47, family=2, type=2, proto=0, laddr=('0.0.0.0', 42692)>
+2025-08-22 11:54:45.325 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=47 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=47, family=2, type=2, proto=0, laddr=('0.0.0.0', 42692)>
+2025-08-22 13:27:03.734 ERROR (MainThread) [habluetooth.scanner] hci0 (34:41:5D:8A:2E:DC): Error stopping scanner: [org.bluez.Error.Failed] No discovery started
+2025-08-22 15:21:23.177 ERROR (MainThread) [habluetooth.scanner] hci0 (34:41:5D:8A:2E:DC): Error stopping scanner: [org.bluez.Error.Failed] No discovery started

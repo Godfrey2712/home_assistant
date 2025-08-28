@@ -22,6 +22,10 @@ case "$1" in
       -e PUID=$PUID -e PGID=$PGID \
       -e TZ=$TZ \
       -v $CONFIG_DIR:/config \
+      -v /run/dbus:/run/dbus:ro \
+      --cap-add=NET_ADMIN \
+      --cap-add=SYS_ADMIN \
+      --security-opt apparmor=unconfined \
       $IMAGE_NAME
     ;;
   
