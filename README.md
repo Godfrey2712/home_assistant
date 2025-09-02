@@ -176,3 +176,143 @@ ip addr
   - Ubuntu Laptop → `http://localhost:8123`  
   - Raspberry Pi → `http://<raspberrypi-ip>:8123`  
   - Proxmox VM → `http://<vm-ip>:8123`  
+
+
+# 🚀 Setup Guide: MCP Server for Claude, Cursor, and Custom Clients  
+
+This guide explains how to set up and run the **MCP Server** for integration with Claude Desktop, Cursor, and other custom clients. It also covers Docker setup, environment configuration, and troubleshooting.  
+
+---
+
+## 📦 Requirements  
+
+- Docker installed (`>= 20.x`)  
+- `.env` file with the following variables:  
+
+```env
+HA_URL_LOCAL=
+HA_URL_LAB=
+HA_TOKEN_LOCAL=
+HA_TOKEN_LAB=
+PYTHONPATH=/app
+```
+
+⚠️ Keep your `.env` file **private** – do not commit it to GitHub.  
+
+---
+
+## 🐳 Build & Run with Docker  
+
+### 1. Build the image  
+
+```bash
+docker build -t mcp_server:latest .
+```
+
+### 2. Run the container  
+
+Use your `.env` file to inject environment variables into the container:  
+
+```bash
+docker run -i --rm --network=host --env-file .env mcp_server:latest
+```
+
+**Options explained:**  
+- `-i` → interactive (MCP uses stdio for communication)  
+- `--rm` → auto-remove container when stopped  
+- `--network=host` → share host network (so `http://localhost:8123` works directly)  
+- `--env-file .env` → loads secrets and configs from `.env`  
+
+---
+
+## ▶️ Easy Start Script  
+
+For convenience, use the helper script:  
+
+```bash
+/homeassistant.sh start-mcp
+```
+
+This wraps the build & run steps into a single command.  
+
+---
+
+## 🐍 Python Environment Access  
+
+Inside your containerized MCP server, you can access environment variables directly:  
+
+```python
+import os
+
+HA_URL = os.getenv("HA_URL_LOCAL")
+HA_TOKEN = os.getenv("HA_TOKEN_LOCAL")
+```
+
+👉 Since Docker injects these variables, you **don’t need** `load_dotenv()` inside the container.  
+
+---
+
+## 🔍 Debugging & Logs  
+
+If you need to check environment variables or connectivity inside the container:  
+
+1. Run the container in detached mode:  
+   ```bash
+   docker run -d --name mcp_test --network=host --env-file .env mcp_server:latest
+   ```
+
+2. Open a shell inside the container:  
+   ```bash
+   docker exec -it mcp_test /bin/bash
+   ```
+
+3. Print environment variables:  
+   ```bash
+   env | grep HA_
+   ```
+
+4. Test connectivity to Home Assistant:  
+   ```bash
+   curl -H "Authorization: Bearer $HA_TOKEN_LOCAL" "$HA_URL_LOCAL/api/"
+   ```
+
+5. Stop and remove the container:  
+   ```bash
+   docker stop mcp_test && docker rm mcp_test
+   ```
+
+---
+
+## ✅ Notes  
+
+- You **don’t need** to copy `.env` into the Docker image – it is passed at runtime via `--env-file`.  
+- If you want portability (image always contains `.env`), you can modify the Dockerfile to `COPY .env .env`, but it’s **not recommended** for security reasons.  
+- Keep `.env` files out of version control (`.gitignore` them).  
+
+---
+
+# 🖥️ Using MCP Server with Claude Desktop or Cursor  
+
+To connect **Claude Desktop** or **Cursor** with your Home Assistant MCP server, configure the MCP client with the following JSON.  
+
+---
+
+## 📄 MCP Config  
+
+```json
+{
+  "mcpServers": {
+    "Hass-MCP": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "--env-file",
+        "<FILE_PATH>/.env",
+        "--network=host",
+        "mcp_server:latest"
+      ]
+    }
+  }
+}

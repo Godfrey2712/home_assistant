@@ -16,7 +16,7 @@ case "$1" in
       mkdir -p "$CONFIG_DIR"
     fi
 
-    sudo docker run -d \
+    docker run -d \
       --name=$CONTAINER_NAME \
       --network=host \
       -e PUID=$PUID -e PGID=$PGID \
@@ -28,31 +28,38 @@ case "$1" in
       --security-opt apparmor=unconfined \
       $IMAGE_NAME
     ;;
+      
+  start-mcp)
+    echo "Building and running MCP server..."
+    cd hass-mcp || exit
+    docker build -t mcp_server:latest .
+    docker run -i --rm --network=host --env-file .env mcp_server:latest
+    ;;
   
   stop)
     echo "Stopping Home Assistant container..."
-    sudo docker stop $CONTAINER_NAME
+    docker stop $CONTAINER_NAME
     ;;
   
   restart)
     echo "Restarting Home Assistant container..."
-    sudo docker restart $CONTAINER_NAME
+    docker restart $CONTAINER_NAME
     ;;
   
   remove)
     echo "Stopping and removing Home Assistant container..."
-    sudo docker stop $CONTAINER_NAME
-    sudo docker rm $CONTAINER_NAME
+    docker stop $CONTAINER_NAME
+    docker rm $CONTAINER_NAME
     ;;
   
   logs)
     echo "Showing logs for Home Assistant container..."
-    sudo docker logs -f $CONTAINER_NAME
+    docker logs -f $CONTAINER_NAME
     ;;
   
   status)
     echo "Checking Home Assistant container status..."
-    sudo docker ps -a | grep $CONTAINER_NAME
+    docker ps -a | grep $CONTAINER_NAME
     ;;
   
   *)

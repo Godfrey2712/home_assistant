@@ -4,149 +4,149 @@
   "key": "core.restore_state",
   "data": [
     {
-      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2025-08-20T20:16:03.821488+00:00","last_reported":"2025-08-20T20:16:03.821488+00:00","last_updated":"2025-08-20T20:16:03.821488+00:00","context":{"id":"01K34HZNQDRK59DQRS0MCCVKH3","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2025-09-02T15:30:14.392874+00:00","last_reported":"2025-09-02T15:30:14.392874+00:00","last_updated":"2025-09-02T15:30:14.392874+00:00","context":{"id":"01K45GSN7RFHQM7PWPK3Z0XANT","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatic backup"},"last_changed":"2025-08-20T20:16:03.932916+00:00","last_reported":"2025-08-20T20:16:03.932916+00:00","last_updated":"2025-08-20T20:16:03.932916+00:00","context":{"id":"01K34HZNTWNJ01HMR3EJQGTWWG","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatic backup"},"last_changed":"2025-09-02T15:30:14.703700+00:00","last_reported":"2025-09-02T15:30:14.703700+00:00","last_updated":"2025-09-02T15:30:14.703700+00:00","context":{"id":"01K45GSNHF2DR7T7T9QSKSFKTA","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"person.godfrey_inyama","state":"not_home","attributes":{"editable":true,"id":"godfrey_inyama","device_trackers":["device_tracker.godfrey_s_samsung"],"latitude":55.9610554,"longitude":-3.4566118,"gps_accuracy":33,"source":"device_tracker.godfrey_s_samsung","user_id":"7aed93c9c0084e3e9179232fbc72ad80","friendly_name":"GODFREY INYAMA"},"last_changed":"2025-08-22T13:22:28.265119+00:00","last_reported":"2025-08-22T14:21:29.829198+00:00","last_updated":"2025-08-22T14:21:29.829198+00:00","context":{"id":"01K392FWB51TAPRNRAGGYWZZF1","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"person.godfrey_inyama","state":"not_home","attributes":{"editable":true,"id":"godfrey_inyama","device_trackers":["device_tracker.godfrey_s_samsung"],"latitude":55.9612762,"longitude":-3.4565989,"gps_accuracy":14,"source":"device_tracker.godfrey_s_samsung","user_id":"7aed93c9c0084e3e9179232fbc72ad80","friendly_name":"GODFREY INYAMA"},"last_changed":"2025-09-02T15:30:15.667648+00:00","last_reported":"2025-09-02T15:47:25.683122+00:00","last_updated":"2025-09-02T15:47:25.683122+00:00","context":{"id":"01K45HS4BK4QFZWKB2QGADMR8Z","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"automation.battery_notification","state":"on","attributes":{"id":"1755719609497","last_triggered":"2025-08-22T13:22:28.265540+00:00","mode":"single","current":0,"friendly_name":"Battery Notification"},"last_changed":"2025-08-20T20:16:05.191297+00:00","last_reported":"2025-08-22T13:22:28.568916+00:00","last_updated":"2025-08-22T13:22:28.568916+00:00","context":{"id":"01K38Z3SS9295SH0WYVYSHN934","parent_id":"01K38Z3SS6N4V65EC04D2980GG","user_id":null}},
+      "state": {"entity_id":"automation.battery_notification","state":"on","attributes":{"id":"1755719609497","last_triggered":"2025-08-28T21:57:54.576033+00:00","mode":"single","current":0,"friendly_name":"Battery Notification"},"last_changed":"2025-09-02T15:30:16.051508+00:00","last_reported":"2025-09-02T15:30:16.051508+00:00","last_updated":"2025-09-02T15:30:16.051508+00:00","context":{"id":"01K45GSPVKQHZZ7VD1SEHPKX2S","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2025-08-20T20:16:05.533984+00:00","last_reported":"2025-08-20T20:16:05.533984+00:00","last_updated":"2025-08-20T20:16:05.533984+00:00","context":{"id":"01K34HZQCXZW0MW4GQCFCAGHZ7","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2025-09-02T15:30:18.100779+00:00","last_reported":"2025-09-02T15:30:18.100779+00:00","last_updated":"2025-09-02T15:30:18.100779+00:00","context":{"id":"01K45GSRVMPNYP2CH41B2FQ8FA","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"device_tracker.godfrey_s_samsung","state":"not_home","attributes":{"source_type":"gps","latitude":55.9610554,"longitude":-3.4566118,"gps_accuracy":33,"altitude":150.0,"course":240,"speed":0,"vertical_accuracy":48,"friendly_name":"Godfrey's Samsung"},"last_changed":"2025-08-22T14:21:29.829064+00:00","last_reported":"2025-08-22T14:21:29.829064+00:00","last_updated":"2025-08-22T14:21:29.829064+00:00","context":{"id":"01K392FWB5NHT7PX9V70P23034","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"device_tracker.godfrey_s_samsung","state":"not_home","attributes":{"source_type":"gps","latitude":55.9612762,"longitude":-3.4565989,"gps_accuracy":14,"altitude":135.0,"course":0,"speed":0,"vertical_accuracy":1,"friendly_name":"Godfrey's Samsung"},"last_changed":"2025-09-02T15:47:25.682929+00:00","last_reported":"2025-09-02T15:47:25.682929+00:00","last_updated":"2025-09-02T15:47:25.682929+00:00","context":{"id":"01K45HS4BJ5MH7993V5N8AY669","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_battery_level","state":"13","attributes":{"state_class":"measurement","unit_of_measurement":"%","device_class":"battery","icon":"mdi:battery-10","friendly_name":"Godfrey's Samsung Battery level"},"last_changed":"2025-08-22T14:19:29.913746+00:00","last_reported":"2025-08-22T14:19:29.913746+00:00","last_updated":"2025-08-22T14:19:29.913746+00:00","context":{"id":"01K392C77SWYH3B9AX63ERQKQT","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.godfrey_s_samsung_battery_level","state":"35","attributes":{"state_class":"measurement","unit_of_measurement":"%","device_class":"battery","icon":"mdi:battery-30","friendly_name":"Godfrey's Samsung Battery level"},"last_changed":"2025-09-02T15:45:23.342267+00:00","last_reported":"2025-09-02T15:45:23.342267+00:00","last_updated":"2025-09-02T15:45:23.342267+00:00","context":{"id":"01K45HNCWEE3CWR11MFETXSKJ3","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": 13,
+        "native_value": 35,
         "native_unit_of_measurement": "%"
       },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_battery_state","state":"discharging","attributes":{"options":["charging","discharging","full","not_charging"],"device_class":"enum","icon":"mdi:battery-minus","friendly_name":"Godfrey's Samsung Battery state"},"last_changed":"2025-08-22T13:22:28.262544+00:00","last_reported":"2025-08-22T13:22:28.262544+00:00","last_updated":"2025-08-22T13:22:28.262544+00:00","context":{"id":"01K38Z3SS6VAKK9R6G6PY3YS3F","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.godfrey_s_samsung_battery_state","state":"discharging","attributes":{"options":["charging","discharging","full","not_charging"],"device_class":"enum","icon":"mdi:battery-minus","friendly_name":"Godfrey's Samsung Battery state"},"last_changed":"2025-09-02T15:30:18.218722+00:00","last_reported":"2025-09-02T15:30:18.218722+00:00","last_updated":"2025-09-02T15:30:18.218722+00:00","context":{"id":"01K45GSRZAKH92WC8T5YQDPFBC","parent_id":null,"user_id":null}},
       "extra_data": {
         "native_value": "discharging",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_charger_type","state":"none","attributes":{"options":["ac","usb","wireless","dock","none"],"device_class":"enum","icon":"mdi:battery","friendly_name":"Godfrey's Samsung Charger type"},"last_changed":"2025-08-22T13:22:28.262693+00:00","last_reported":"2025-08-22T13:22:28.262693+00:00","last_updated":"2025-08-22T13:22:28.262693+00:00","context":{"id":"01K38Z3SS66M2VMFDKZHY2S6JF","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.godfrey_s_samsung_charger_type","state":"none","attributes":{"options":["ac","usb","wireless","dock","none"],"device_class":"enum","icon":"mdi:battery","friendly_name":"Godfrey's Samsung Charger type"},"last_changed":"2025-09-02T15:30:18.218863+00:00","last_reported":"2025-09-02T15:30:18.218863+00:00","last_updated":"2025-09-02T15:30:18.218863+00:00","context":{"id":"01K45GSRZANXSAE53VSP0S4RTF","parent_id":null,"user_id":null}},
       "extra_data": {
         "native_value": "none",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_heart_rate","state":"73.0","attributes":{"date":"2025-08-22T13:27:27Z","source":"com.google.android.apps.fitness","unit_of_measurement":"bpm","icon":"mdi:heart-pulse","friendly_name":"Godfrey's Samsung Heart rate"},"last_changed":"2025-08-22T13:29:27.748956+00:00","last_reported":"2025-08-22T13:30:08.868162+00:00","last_updated":"2025-08-22T13:29:27.748956+00:00","context":{"id":"01K38ZGKE4TXZX7NQZY2RQMKBE","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.godfrey_s_samsung_battery_power","state":"-0.06","attributes":{"state_class":"measurement","current":-0.016,"voltage":3.811,"unit_of_measurement":"W","device_class":"power","icon":"mdi:battery-minus","friendly_name":"Godfrey's Samsung Battery power"},"last_changed":"2025-09-02T15:45:23.342546+00:00","last_reported":"2025-09-02T15:45:23.342546+00:00","last_updated":"2025-09-02T15:45:23.342546+00:00","context":{"id":"01K45HNCWE9JR7X1MSDG7V2FBK","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": 73.0,
-        "native_unit_of_measurement": "bpm"
-      },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
-    },
-    {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_battery_power","state":"-0.85","attributes":{"state_class":"measurement","current":-0.234,"voltage":3.627,"unit_of_measurement":"W","device_class":"power","icon":"mdi:battery-minus","friendly_name":"Godfrey's Samsung Battery power"},"last_changed":"2025-08-22T14:19:29.913883+00:00","last_reported":"2025-08-22T14:19:29.913883+00:00","last_updated":"2025-08-22T14:19:29.913883+00:00","context":{"id":"01K392C77SM7MX6QY6GJ8615D0","parent_id":null,"user_id":null}},
-      "extra_data": {
-        "native_value": -0.85,
+        "native_value": -0.06,
         "native_unit_of_measurement": "W"
       },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_resting_heart_rate","state":"55.0","attributes":{"date":"2025-08-20T23:13:16.050Z","source":"fi.polar.polarflow","unit_of_measurement":"bpm","icon":"mdi:heart-pulse","friendly_name":"Godfrey's Samsung Resting heart rate"},"last_changed":"2025-08-22T13:22:28.263154+00:00","last_reported":"2025-08-22T13:30:08.868289+00:00","last_updated":"2025-08-22T13:22:28.263154+00:00","context":{"id":"01K38Z3SS7XPJWW303SFV7YNEY","parent_id":null,"user_id":null}},
-      "extra_data": {
-        "native_value": 55.0,
-        "native_unit_of_measurement": "bpm"
-      },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
-    },
-    {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_steps_sensor","state":"22764","attributes":{"state_class":"total_increasing","unit_of_measurement":"steps","icon":"mdi:walk","friendly_name":"Godfrey's Samsung Steps sensor"},"last_changed":"2025-08-22T13:22:28.263296+00:00","last_reported":"2025-08-22T13:22:28.263296+00:00","last_updated":"2025-08-22T13:22:28.263296+00:00","context":{"id":"01K38Z3SS7BSBQX25EBPETSZTC","parent_id":null,"user_id":null}},
-      "extra_data": {
-        "native_value": "22764",
-        "native_unit_of_measurement": "steps"
-      },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
-    },
-    {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_vo2_max","state":"46.0","attributes":{"date":"2025-08-20T23:13:16.050Z","measurementMethod":"other","source":"fi.polar.polarflow","unit_of_measurement":"mL/kg/min","icon":"mdi:heart","friendly_name":"Godfrey's Samsung VO2 max"},"last_changed":"2025-08-22T13:22:28.263439+00:00","last_reported":"2025-08-22T13:22:28.263439+00:00","last_updated":"2025-08-22T13:22:28.263439+00:00","context":{"id":"01K38Z3SS7VQR42M0EBMSFN57H","parent_id":null,"user_id":null}},
-      "extra_data": {
-        "native_value": 46.0,
-        "native_unit_of_measurement": "mL/kg/min"
-      },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
-    },
-    {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_weight","state":"56000.0","attributes":{"date":"2025-08-20T23:13:16.050Z","source":"fi.polar.polarflow","unit_of_measurement":"g","device_class":"weight","icon":"mdi:scale-bathroom","friendly_name":"Godfrey's Samsung Weight"},"last_changed":"2025-08-22T13:22:28.263591+00:00","last_reported":"2025-08-22T13:30:08.868454+00:00","last_updated":"2025-08-22T13:22:28.263591+00:00","context":{"id":"01K38Z3SS77MKHEM4CB7KH8WV1","parent_id":null,"user_id":null}},
-      "extra_data": {
-        "native_value": 56000.0,
-        "native_unit_of_measurement": "g"
-      },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
-    },
-    {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_car_name","state":"unavailable","attributes":{"icon":"mdi:car-info","friendly_name":"Godfrey's Samsung Car name"},"last_changed":"2025-08-20T23:25:26.893117+00:00","last_reported":"2025-08-22T13:22:28.263724+00:00","last_updated":"2025-08-22T13:22:28.263724+00:00","context":{"id":"01K38Z3SS7K1HMQHF3YJ5K5JJG","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.godfrey_s_samsung_car_name","state":"unavailable","attributes":{"icon":"mdi:car-info","friendly_name":"Godfrey's Samsung Car name"},"last_changed":"2025-09-02T15:30:18.219163+00:00","last_reported":"2025-09-02T15:30:18.219163+00:00","last_updated":"2025-09-02T15:30:18.219163+00:00","context":{"id":"01K45GSRZB0HP6V8M4JXBX1VMJ","parent_id":null,"user_id":null}},
       "extra_data": {
         "native_value": "unavailable",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_daily_steps","state":"0.0","attributes":{"state_class":"total_increasing","endTime":"2025-08-22T14:14:30.086Z","sources":[],"unit_of_measurement":"steps","icon":"mdi:walk","friendly_name":"Godfrey's Samsung Daily steps"},"last_changed":"2025-08-22T13:22:28.263866+00:00","last_reported":"2025-08-22T14:19:29.914199+00:00","last_updated":"2025-08-22T14:19:29.914199+00:00","context":{"id":"01K392C77T0REWB0FB08CZMAB2","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.godfrey_s_samsung_steps_sensor","state":"44173","attributes":{"state_class":"total_increasing","unit_of_measurement":"steps","icon":"mdi:walk","friendly_name":"Godfrey's Samsung Steps sensor"},"last_changed":"2025-09-02T15:45:23.342690+00:00","last_reported":"2025-09-02T15:45:23.342690+00:00","last_updated":"2025-09-02T15:45:23.342690+00:00","context":{"id":"01K45HNCWER0JBSRGX2ZGGAYFE","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": 0.0,
+        "native_value": "44173",
         "native_unit_of_measurement": "steps"
       },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-09-02T16:15:26.037693+00:00"
     },
     {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_heart_rate_variability","state":"unknown","attributes":{"unit_of_measurement":"ms","device_class":"duration","icon":"mdi:heart-pulse","friendly_name":"Godfrey's Samsung Heart rate variability"},"last_changed":"2025-08-22T13:22:28.264023+00:00","last_reported":"2025-08-22T13:30:08.868227+00:00","last_updated":"2025-08-22T13:22:28.264023+00:00","context":{"id":"01K38Z3SS8ANQ757HZSMT088SV","parent_id":null,"user_id":null}},
-      "extra_data": {
-        "native_value": null,
-        "native_unit_of_measurement": "ms"
-      },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
-    },
-    {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_systolic_blood_pressure","state":"128.0","attributes":{"bodyPosition":"unknown","date":"2025-08-22T13:27:27Z","measurementLocation":"unknown","source":"com.google.android.apps.fitness","unit_of_measurement":"mmHg","device_class":"pressure","icon":"mdi:heart-pulse","friendly_name":"Godfrey's Samsung Systolic blood pressure"},"last_changed":"2025-08-22T13:29:27.749258+00:00","last_reported":"2025-08-22T13:29:27.749258+00:00","last_updated":"2025-08-22T13:29:27.749258+00:00","context":{"id":"01K38ZGKE5NKCCHZJRF11B0MWQ","parent_id":null,"user_id":null}},
-      "extra_data": {
-        "native_value": 128.0,
-        "native_unit_of_measurement": "mmHg"
-      },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
-    },
-    {
-      "state": {"entity_id":"sensor.godfrey_s_samsung_diastolic_blood_pressure","state":"78.0","attributes":{"bodyPosition":"unknown","date":"2025-08-22T13:27:27Z","measurementLocation":"unknown","source":"com.google.android.apps.fitness","unit_of_measurement":"mmHg","device_class":"pressure","icon":"mdi:heart-pulse","friendly_name":"Godfrey's Samsung Diastolic blood pressure"},"last_changed":"2025-08-22T13:29:27.748822+00:00","last_reported":"2025-08-22T13:29:27.748822+00:00","last_updated":"2025-08-22T13:29:27.748822+00:00","context":{"id":"01K38ZGKE41PPK7ZGX713PEV7P","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.godfrey_s_samsung_diastolic_blood_pressure","state":"78.0","attributes":{"bodyPosition":"unknown","date":"2025-08-22T13:27:27Z","measurementLocation":"unknown","source":"com.google.android.apps.fitness","unit_of_measurement":"mmHg","device_class":"pressure","icon":"mdi:heart-pulse","friendly_name":"Godfrey's Samsung Diastolic blood pressure"},"last_changed":"2025-08-28T16:33:13.040745+00:00","last_reported":"2025-08-28T16:33:13.040745+00:00","last_updated":"2025-08-28T16:33:13.040745+00:00","context":{"id":"01K3RRDCAG88450TKE3TYNM875","parent_id":null,"user_id":null}},
       "extra_data": {
         "native_value": 78.0,
         "native_unit_of_measurement": "mmHg"
       },
-      "last_seen": "2025-08-22T14:21:35.151354+00:00"
+      "last_seen": "2025-08-28T16:37:15.184038+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.godfrey_s_samsung_heart_rate","state":"73.0","attributes":{"date":"2025-08-22T13:27:27Z","source":"com.google.android.apps.fitness","unit_of_measurement":"bpm","icon":"mdi:heart-pulse","friendly_name":"Godfrey's Samsung Heart rate"},"last_changed":"2025-08-28T16:33:13.040899+00:00","last_reported":"2025-08-28T16:33:13.040899+00:00","last_updated":"2025-08-28T16:33:13.040899+00:00","context":{"id":"01K3RRDCAGY60M6JPDH35NJDNT","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 73.0,
+        "native_unit_of_measurement": "bpm"
+      },
+      "last_seen": "2025-08-28T16:37:15.252836+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.godfrey_s_samsung_heart_rate_variability","state":"unknown","attributes":{"unit_of_measurement":"ms","device_class":"duration","icon":"mdi:heart-pulse","friendly_name":"Godfrey's Samsung Heart rate variability"},"last_changed":"2025-08-28T16:33:13.041054+00:00","last_reported":"2025-08-28T16:33:13.041054+00:00","last_updated":"2025-08-28T16:33:13.041054+00:00","context":{"id":"01K3RRDCAHCTFP9Q4JS3AGTV0T","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": null,
+        "native_unit_of_measurement": "ms"
+      },
+      "last_seen": "2025-08-28T16:37:15.272722+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.godfrey_s_samsung_resting_heart_rate","state":"55.0","attributes":{"date":"2025-08-20T23:13:16.050Z","source":"fi.polar.polarflow","unit_of_measurement":"bpm","icon":"mdi:heart-pulse","friendly_name":"Godfrey's Samsung Resting heart rate"},"last_changed":"2025-08-28T16:33:13.041300+00:00","last_reported":"2025-08-28T16:33:13.041300+00:00","last_updated":"2025-08-28T16:33:13.041300+00:00","context":{"id":"01K3RRDCAHM4A51X8RSYPT85AP","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 55.0,
+        "native_unit_of_measurement": "bpm"
+      },
+      "last_seen": "2025-08-28T16:37:15.323986+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.godfrey_s_samsung_daily_steps","state":"0.0","attributes":{"state_class":"total_increasing","endTime":"2025-08-22T14:14:30.086Z","sources":[],"unit_of_measurement":"steps","icon":"mdi:walk","friendly_name":"Godfrey's Samsung Daily steps"},"last_changed":"2025-08-28T16:33:13.041440+00:00","last_reported":"2025-08-28T16:33:13.041440+00:00","last_updated":"2025-08-28T16:33:13.041440+00:00","context":{"id":"01K3RRDCAH0B4XH5XE5ZWNQ6A4","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 0.0,
+        "native_unit_of_measurement": "steps"
+      },
+      "last_seen": "2025-08-28T16:37:15.357728+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.godfrey_s_samsung_systolic_blood_pressure","state":"128.0","attributes":{"bodyPosition":"unknown","date":"2025-08-22T13:27:27Z","measurementLocation":"unknown","source":"com.google.android.apps.fitness","unit_of_measurement":"mmHg","device_class":"pressure","icon":"mdi:heart-pulse","friendly_name":"Godfrey's Samsung Systolic blood pressure"},"last_changed":"2025-08-28T16:33:13.041595+00:00","last_reported":"2025-08-28T16:33:13.041595+00:00","last_updated":"2025-08-28T16:33:13.041595+00:00","context":{"id":"01K3RRDCAHBVQSSYJQ0NJ3S0R1","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 128.0,
+        "native_unit_of_measurement": "mmHg"
+      },
+      "last_seen": "2025-08-28T16:37:15.374517+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.godfrey_s_samsung_vo2_max","state":"46.0","attributes":{"date":"2025-08-20T23:13:16.050Z","measurementMethod":"other","source":"fi.polar.polarflow","unit_of_measurement":"mL/kg/min","icon":"mdi:heart","friendly_name":"Godfrey's Samsung VO2 max"},"last_changed":"2025-08-28T16:33:13.041725+00:00","last_reported":"2025-08-28T16:33:13.041725+00:00","last_updated":"2025-08-28T16:33:13.041725+00:00","context":{"id":"01K3RRDCAHTS2F94ESJSZF2V18","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 46.0,
+        "native_unit_of_measurement": "mL/kg/min"
+      },
+      "last_seen": "2025-08-28T16:37:15.407300+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.godfrey_s_samsung_weight","state":"56000.0","attributes":{"date":"2025-08-20T23:13:16.050Z","source":"fi.polar.polarflow","unit_of_measurement":"g","device_class":"weight","icon":"mdi:scale-bathroom","friendly_name":"Godfrey's Samsung Weight"},"last_changed":"2025-08-28T16:33:13.041882+00:00","last_reported":"2025-08-28T16:33:13.041882+00:00","last_updated":"2025-08-28T16:33:13.041882+00:00","context":{"id":"01K3RRDCAH70BGYBZ8550GP8QR","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 56000.0,
+        "native_unit_of_measurement": "g"
+      },
+      "last_seen": "2025-08-28T16:37:15.425679+00:00"
     }
   ]
 }

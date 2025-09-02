@@ -81,9 +81,9 @@
         "access_token_expiration": 1800.0,
         "token": "a58707475e1d321d0c86620bddf32d8e9ff6862e234c4f2d4d639d6e82bbc982fbc2f4a33e39ca27abe9a71108b9099183975472ce7b306e412381ab7d290b75",
         "jwt_key": "8560d513bed6a86fe74ea084bdf2ee99f571fb4770f9086f30c4b6f95a20325fb67bb302f45967e81c349cc48d69ea652364b809cf9aa27b1028cdf83ca74903",
-        "last_used_at": "2025-08-22T13:56:34.426934+00:00",
+        "last_used_at": "2025-09-02T16:29:18.544430+00:00",
         "last_used_ip": "::1",
-        "expire_at": 1763646994.426934,
+        "expire_at": 1764606558.54443,
         "credential_id": "5a382f2197994faf9347e852626e25e4",
         "version": "2025.7.4"
       },
@@ -102,6 +102,23 @@
         "last_used_ip": "192.168.1.117",
         "expire_at": 1763645172.52952,
         "credential_id": "5a382f2197994faf9347e852626e25e4",
+        "version": "2025.7.4"
+      },
+      {
+        "id": "942945c4b99447bc8b95e407c9205d8a",
+        "user_id": "7aed93c9c0084e3e9179232fbc72ad80",
+        "client_id": null,
+        "client_name": "home_assistant_local",
+        "client_icon": null,
+        "token_type": "long_lived_access_token",
+        "created_at": "2025-08-28T12:27:01.203865+00:00",
+        "access_token_expiration": 315360000.0,
+        "token": "bfffc03ed87b29b32b63207d0f340c542b81fdc10089f24d87d82f78348e07ac03e92d6ad76d7f9126941826ec9750fa8e382b3cc2ab9f2ce9533ce2faa60d24",
+        "jwt_key": "6cae556396a646aa5c890e5e0ef3fcae2c8229ae9c16eb46148556dec9901158f61eaaa71d48d511ba899dd43d16d0ee5c31afd555e755d2683b4e937767ad20",
+        "last_used_at": "2025-08-28T12:27:01.204056+00:00",
+        "last_used_ip": null,
+        "expire_at": null,
+        "credential_id": null,
         "version": "2025.7.4"
       }
     ]
